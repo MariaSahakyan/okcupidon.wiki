@@ -9,3 +9,5 @@
 
 
 [content](files/path/to/file "ALT TEXT")
+
+[link text](files/path/to/file "ALT TEXT")
