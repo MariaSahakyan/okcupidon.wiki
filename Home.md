@@ -6,3 +6,5 @@
     </ul>
 </li>
 </ul>
+
+Precious::App.set(:default_markup, :asciidoc)
