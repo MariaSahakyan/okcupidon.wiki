@@ -7,4 +7,16 @@
 </li>
 </ul>
 
-Precious::App.set(:default_markup, :asciidoc)
+name: Wiki Content Sync
+
+on:
+  push:
+    branches:
+      - master
+      - main
+    paths:
+      - "docs/**"
+  repository_dispatch:
+    types: [docs]
+  workflow_dispatch:
+  gollum:
