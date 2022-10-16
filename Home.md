@@ -10,4 +10,8 @@
 
 [content](files/path/to/file "ALT TEXT")
 
-[link text](files/path/to/file "ALT TEXT")
+bla bla
+
+[content 2](files/path/to/file "ALT TEXT")
+
+bla bla
