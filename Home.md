@@ -8,10 +8,5 @@
 </ul>
 
 
-[content](https://github.com/MariaSahakyan/okcupidon/wiki/content "ALT TEXT")
+[content](https://github.com/MariaSahakyan/okcupidon/wiki/content)
 
-bla bla
-
-[content 2](files/path/to/file "ALT TEXT")
-
-bla bla
