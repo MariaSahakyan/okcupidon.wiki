@@ -7,16 +7,5 @@
 </li>
 </ul>
 
-name: Wiki Content Sync
 
-on:
-  push:
-    branches:
-      - master
-      - main
-    paths:
-      - "docs/**"
-  repository_dispatch:
-    types: [docs]
-  workflow_dispatch:
-  gollum:
+[content](files/path/to/file "ALT TEXT")
